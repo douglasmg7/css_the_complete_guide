@@ -1,0 +1,22 @@
+* {
+    font-family: 'sans-serif';
+}
+
+h1 {
+    font-family: sans-serif;
+    color: blue;
+}
+
+code {
+    font-family: monospace;
+    color: red;
+}
+
+li.second-instruction code {
+    color: green;
+}
+
+li ~ li {
+    color: white;
+    background-color: black;
+}
